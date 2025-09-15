@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">WeatherLite</string>
+
+    <!-- Títulos -->
+    <string name="nombre_app">Ciudades App</string>
+    <string name="subtitulo_app">Explora ciudades del mundo</string>
+
+    <!-- Botones -->
+    <string name="buscar_ciudades">Buscar ciudades</string>
+    <string name="abrir_ultima_ciudad">Abrir última ciudad</string>
+    <string name="ajustes">Ajustes</string>
+
+    <!-- Información -->
+    <string name="version_app">Versión 1.0</string>
+
+    <!-- Descripciones -->
+    <string name="descripcion_logo">Logo de la aplicación</string>
+
+    <!-- Búsqueda de Ciudades -->
+    <string name="titulo_busqueda">Buscar Ciudades</string>
+    <string name="subtitulo_busqueda">Encuentra información de ciudades</string>
+    <string name="label_buscar_ciudad">Ingresa el nombre de la ciudad</string>
+    <string name="hint_ciudad">Ciudad (ej. La Paz)</string>
+    <string name="boton_buscar">Buscar</string>
+
+    <!-- Resultados -->
+    <string name="titulo_resultados">Resultados</string>
+    <string name="sin_resultados">0 resultados</string>
+    <string name="mensaje_buscar_ciudad">Ingresa el nombre de una ciudad para comenzar</string>
+    <string name="ayuda_busqueda">Puedes buscar por nombre completo o parcial</string>
+
+    <!-- Descripciones -->
+    <string name="descripcion_busqueda">Ícono de búsqueda</string>
+    <string name="descripcion_ubicacion">Ícono de ubicación</string>
+    <string name="descripcion_sin_resultados">Sin resultados de búsqueda</string>
+
+    <!-- Detalle del Clima -->
+    <string name="nombre_ciudad_default">Ciudad</string>
+    <string name="fecha_actual">Fecha actual</string>
+    <string name="titulo_controles">Controles</string>
+    <string name="cargar_pronostico">Cargar pronóstico</string>
+    <string name="cancelar_calculo">Cancelar cálculo</string>
+
+    <!-- Información del Clima -->
+    <string name="titulo_informacion_clima">Información del Clima</string>
+    <string name="ahora_placeholder">Ahora: ...</string>
+    <string name="promedio_placeholder">Promedio (6h): ...</string>
+    <string name="tendencia_placeholder">Tendencia: ...</string>
+    <string name="cargando_datos">Cargando datos del clima...</string>
+
+    <!-- Gráfico -->
+    <string name="titulo_grafico_tendencia">Tendencia Climática</string>
+    <string name="periodo_6h">6 horas</string>
+
+    <!-- Descripciones -->
+    <string name="descripcion_icono_clima">Ícono del estado del clima</string>
+    <string name="descripcion_estado_conexion">Estado de la conexión</string>
+    <string name="descripcion_informacion">Ícono de información</string>
+    <string name="descripcion_grafico">Ícono de gráfico</string>
+
+    <!-- Item Ciudad -->
+    <string name="descripcion_ciudad">Ícono de ciudad</string>
+    <string name="descripcion_ir_ciudad">Ir a ciudad</string>
+
+
+    <string name="titulo_configuracion">Configuración</string>
+
+    <string name="titulo_mantenimiento">Mantenimiento</string>
+
+    <string name="titulo_informacion">Información</string>
+
+    <string name="descripcion_configuracion">Ícono de configuración</string>
+
+    <string name="descripcion_mantenimiento">Ícono de mantenimiento</string>
+
+    <string name="descripcion_info">Ícono de información</string>
+
+    <string name="descripcion_autorefresco">Actualiza automáticamente los datos del clima</string>
+</resources>

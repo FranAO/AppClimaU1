@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores Primarios -->
+    <color name="color_primario">#1976D2</color>
+    <color name="color_primario_claro">#BBDEFB</color>
+    <color name="color_secundario">#757575</color>
+
+    <!-- Colores de Fondo -->
+    <color name="fondo_claro">#FAFAFA</color>
+
+    <!-- Colores de Texto -->
+    <color name="texto_primario">#212121</color>
+    <color name="texto_secundario">#757575</color>
+    <color name="texto_terciario">#BDBDBD</color>
+
+    <!-- Divisor -->
+    <color name="color_divisor">#E0E0E0</color>
+
+    <!-- Color de Error -->
+    <color name="color_error">#D32F2F</color>
+
+    <!-- Colores para el clima -->
+    <color name="clima_azul_claro">#E3F2FD</color>
+    <color name="clima_azul_oscuro">#1976D2</color>
+
+</resources>
